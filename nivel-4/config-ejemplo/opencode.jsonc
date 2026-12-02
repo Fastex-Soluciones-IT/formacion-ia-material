@@ -1,0 +1,5 @@
+// DEMO · DATOS FICTICIOS
+{
+  "$schema": "https://opencode.ai/config.json",
+  "model": "{env:OPENCODE_MODEL}",
+}

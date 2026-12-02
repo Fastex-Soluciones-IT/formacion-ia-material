@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "instalaciones-demo": {
+      "type": "stdio",
+      "command": "uv",
+      "args": ["run", "--directory", "${CLAUDE_PROJECT_DIR:-.}", "server.py"],
+      "env": {
+        "DEMO_API_URL": "${DEMO_API_URL}",
+        "DEMO_API_KEY": "${DEMO_API_KEY}"
+      }
+    }
+  }
+}

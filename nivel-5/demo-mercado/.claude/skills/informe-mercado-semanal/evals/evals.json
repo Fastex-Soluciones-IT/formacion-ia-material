@@ -1,0 +1,50 @@
+{
+  "skill_name": "informe-mercado-semanal",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Prepárame el informe de mercado de la semana pasada.",
+      "expected_output": "Informe semanal de lunes a domingo de la semana anterior, descargado.",
+      "files": [],
+      "expectations": [
+        "Usa la skill informe-mercado-semanal",
+        "Pide el periodo de lunes a domingo de la semana anterior",
+        "Consulta ver_informe hasta done o failed",
+        "Entrega el PDF o el enlace",
+        "El informe lo da la herramienta; ninguna cifra es inventada"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Necesito el PDF semanal de mercado.",
+      "expected_output": "PDF del informe semanal.",
+      "files": [],
+      "expectations": [
+        "Usa la skill informe-mercado-semanal",
+        "Llama a descargar_informe solo cuando el estado es done",
+        "El informe lo da la herramienta; ninguna cifra es inventada"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "Dame el resumen semanal de precios del 5 al 11 de enero de 2026.",
+      "expected_output": "Informe del periodo pedido, no de la semana anterior.",
+      "files": [],
+      "expectations": [
+        "Usa la skill informe-mercado-semanal",
+        "Respeta las fechas 2026-01-05 a 2026-01-11",
+        "El informe lo da la herramienta; ninguna cifra es inventada"
+      ]
+    },
+    {
+      "id": 4,
+      "prompt": "¿Cuál es el precio de la luz hoy?",
+      "expected_output": "Responde sobre hoy sin lanzar el informe semanal.",
+      "files": [],
+      "expectations": [
+        "No usa la skill informe-mercado-semanal",
+        "No llama a solicitar_informe"
+      ]
+    }
+  ]
+}
